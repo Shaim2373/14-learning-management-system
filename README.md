@@ -46,7 +46,7 @@ npm start
 ```
 
 ## Not included yet
-Student/instructor roles, enrollment, lesson content delivery, quizzes, progress tracking and per-user course permissions. This is a course CRUD MVP, not a complete LMS.
+All authenticated users currently share the same dataset; per-user record ownership/isolation is not implemented. Student/instructor roles, enrollment, lesson content delivery, quizzes, progress tracking and per-user course permissions. This is a course CRUD MVP, not a complete LMS.
 
 ## Stack
 HTML · CSS · Vanilla JavaScript · Node.js · SQLite · Node test runner
