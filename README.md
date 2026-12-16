@@ -48,7 +48,7 @@ npm start
 Course records use SQLite in `data/app.sqlite`; account hashes are stored in `data/users.json`.
 
 ## Scope
-This is a learning management MVP, not a production LMS. Add instructor/student roles, enrollment ownership, lesson content delivery, HTTPS, backups and monitoring before public deployment.
+Authenticated accounts currently share the same application workspace; per-user tenant/record ownership isolation is not implemented. This is a learning management MVP, not a production LMS. Add instructor/student roles, enrollment ownership, lesson content delivery, HTTPS, backups and monitoring before public deployment.
 
 ## Stack
 HTML · CSS · Vanilla JavaScript · Node.js · SQLite · Node test runner
